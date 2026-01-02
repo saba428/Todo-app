@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: todo-app
+Version: 1.0.0
+Summary: In-Memory Todo CLI Application - Phase I
+Requires-Python: >=3.11

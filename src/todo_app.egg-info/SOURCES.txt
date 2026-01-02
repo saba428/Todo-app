@@ -1,0 +1,12 @@
+pyproject.toml
+src/__init__.py
+src/todo/__init__.py
+src/todo/__main__.py
+src/todo/models.py
+src/todo/service.py
+src/todo/storage.py
+src/todo_app.egg-info/PKG-INFO
+src/todo_app.egg-info/SOURCES.txt
+src/todo_app.egg-info/dependency_links.txt
+src/todo_app.egg-info/entry_points.txt
+src/todo_app.egg-info/top_level.txt
